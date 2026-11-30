@@ -1,0 +1,59 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{index.html,admin.html}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/api/index?_route=index.html"
+    },
+    {
+      "source": "/ping",
+      "destination": "/api/index?_route=ping"
+    },
+    {
+      "source": "/download",
+      "destination": "/api/index?_route=download"
+    },
+    {
+      "source": "/upload",
+      "destination": "/api/index?_route=upload"
+    },
+    {
+      "source": "/network-info",
+      "destination": "/api/index?_route=network-info"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/api/index?_route=robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/index?_route=sitemap.xml"
+    },
+    {
+      "source": "/ad-image",
+      "destination": "/api/index?_route=ad-image"
+    },
+    {
+      "source": "/admin",
+      "destination": "/api/index?_route=admin"
+    },
+    {
+      "source": "/admin/banner",
+      "destination": "/api/index?_route=admin/banner"
+    },
+    {
+      "source": "/api/ad",
+      "destination": "/api/index?_route=api/ad"
+    }
+  ]
+}
